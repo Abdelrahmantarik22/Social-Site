@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nerko+One&family=Pacifico&family=Playwrite+HU:wght@100..400&family=Righteous&family=Sora:wght@100..800&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+body{
+  height: 100vh;
+}
+.logo{
+  font-family: "Pacifico", cursive;
+
+  
+}
+
+@theme{
+ --color-purple:#800080;
+ --color-light1:#F0EDCC;
+ --color-dark1:#02343F;
+ --color-purp:#800080c6;
+ --breakpoint-2xl:1440px;
+}
+@layer utilities{
+  .container{
+    margin-inline:auto ;
+  }
+}
+div.relative:hover .layer{
+  top: 50%;
+}
+.layer{
+  background-color: rgba(0, 0, 0, 0.685);
+  height: 100%;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  
+ transition: all .5s;
+}
+.hoover{
+  &:hover span {
+opacity: 1;
+}&:hover h5{
+  
+  opacity: 1;
+  }
+  span,h5{
+    opacity: 0;
+    transition: all .5s;
+  }
+}
